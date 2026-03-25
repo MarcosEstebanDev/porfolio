@@ -1,8 +1,10 @@
-# Plan — Portfolio Personal
+# Portfolio Personal
 
-## Objetivo
-Portfolio minimalista e innovador para atraer recruiters seniors.
-Stack: **Next.js 14 + TypeScript + Tailwind + Framer Motion**
+## 🚀 Deploy
+**Live:** https://porfolio-weld-gamma.vercel.app
+
+## Stack
+**Next.js 14 + TypeScript + Tailwind + Framer Motion**
 Repo: https://github.com/MarcosEstebanDev/porfolio
 
 ## Propuesta visual
